@@ -134,6 +134,32 @@
     $("#authors-list").innerHTML = data.authors.map(([name, affiliation]) => `<li><strong>${escapeHtml(name)}</strong><span>${escapeHtml(affiliation)}</span></li>`).join("");
   }
 
+  function setupCitation() {
+    const button = $("#copy-bibtex");
+    if (!button) return;
+    const citation = $("#bibtex");
+    const status = $("#copy-status");
+    let reset;
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      clearTimeout(reset);
+      status.textContent = "";
+      try {
+        await navigator.clipboard.writeText(citation.textContent);
+        button.textContent = "Copied!";
+        status.textContent = "BibTeX copied to clipboard.";
+        reset = setTimeout(() => {
+          button.textContent = "Copy BibTeX";
+          status.textContent = "";
+        }, 2500);
+      } catch {
+        button.textContent = "Copy BibTeX";
+        window.getSelection().selectAllChildren(citation);
+        status.textContent = "BibTeX selected. Use your device’s Copy command.";
+      }
+    });
+  }
+
   function setupDialogs() {
     $$('dialog').forEach((dialog) => dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); }));
     $$('[data-figure]').forEach((button) => button.addEventListener("click", () => {
@@ -182,4 +208,5 @@
   setupDomainFilters();
   setupDialogs();
   setupNavigation();
+  setupCitation();
 })();

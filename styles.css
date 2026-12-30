@@ -1331,6 +1331,39 @@ td.best { color: #164b08; background: rgba(119,234,59,.22); }
 .authors-list strong { font-size: 1.05rem; }
 .authors-list span { margin-top: 5px; font-size: .8rem; }
 
+@media (min-width: 1051px) {
+  .hero-actions .mobile-paper { display: none; }
+}
+.citation { margin-top: clamp(48px, 7vw, 88px); }
+.citation-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.citation-heading h2 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.6rem); }
+#copy-bibtex {
+  min-width: 118px;
+  padding: 11px 16px;
+  border: 1px solid #55c91f;
+  border-radius: 9px;
+  background: var(--lime);
+  font-size: .84rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+#copy-bibtex:hover { box-shadow: var(--shadow-soft); }
+.citation pre {
+  margin: 18px 0 0;
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  font: .86rem/1.65 ui-monospace, Menlo, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.citation code { font: inherit; }
+@media (max-width: 760px) {
+  .citation pre { font-size: .78rem; }
+}
+#copy-status { min-height: 1.5em; margin: 8px 0 0; color: var(--muted); font-size: .85rem; }
+
 footer { color: #fff; border-top: 0; background: #101419; }
 footer .section-shell { padding-top: 32px; padding-bottom: 32px; }
 footer p { color: #b8c0c8; }
