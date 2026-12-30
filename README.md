@@ -1,6 +1,6 @@
 # ESdB: Embeddings for Sequential Data Benchmark
 
-Welcome to ESdB, the repository accompanying **"Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark and Evaluation of Self-Supervised Methods."**
+ESdB accompanies the paper **[Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](https://arxiv.org/abs/2612.47169)**.
 
 ESdB is a benchmark for evaluating self-supervised sequence embeddings across multiple downstream tasks and data domains. It brings 12 source datasets into a common event-sequence representation and provides targets for classification, regression, forecasting, and anomaly detection.
 
@@ -134,3 +134,23 @@ Some configuration names retain their original implementation names:
 | Favorita | Time series | [Corporacion Favorita Grocery Sales Forecasting](https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting/data) |
 | Rossmann | Time series | [Rossmann Store Sales](https://www.kaggle.com/competitions/rossmann-store-sales/data) |
 | Twitter | Text | [Sentiment140](https://www.kaggle.com/datasets/kazanova/sentiment140/data) |
+
+## Citation
+
+If you use ESdB in your research, please cite our [paper](https://arxiv.org/abs/2612.47169).
+
+```bibtex
+@misc{surkov2026universalsequenceembeddingmultidomain,
+  title={Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task
+         Benchmark for Self-Supervised Methods},
+  author={Egor Surkov and Andrey Savochkin and Grigorii Gulii and
+          Konstantin Sozykin and Dmitry Osin and Albert Bogdanov and
+          Aleksei Shestov and Artem Sakhno and Maksim Makarenko and
+          Andrey Savchenko and Evgeny Burnaev and Egor Shvetsov},
+  year={2026},
+  eprint={2612.47169},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.47169},
+}
+```

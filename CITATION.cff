@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use ESdB in your research, please cite the paper below."
+title: "ESdB: Embeddings for Sequential Data Benchmark"
+authors:
+  - name: "On-Point-RND"
+repository-code: "https://github.com/On-Point-RND/ESdB-Embeddings-for-Sequential-data-Benchmark"
+preferred-citation:
+  type: article
+  title: "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods"
+  authors:
+    - family-names: "Surkov"
+      given-names: "Egor"
+    - family-names: "Savochkin"
+      given-names: "Andrey"
+    - family-names: "Gulii"
+      given-names: "Grigorii"
+    - family-names: "Sozykin"
+      given-names: "Konstantin"
+    - family-names: "Osin"
+      given-names: "Dmitry"
+    - family-names: "Bogdanov"
+      given-names: "Albert"
+    - family-names: "Shestov"
+      given-names: "Aleksei"
+    - family-names: "Sakhno"
+      given-names: "Artem"
+    - family-names: "Makarenko"
+      given-names: "Maksim"
+    - family-names: "Savchenko"
+      given-names: "Andrey"
+    - family-names: "Burnaev"
+      given-names: "Evgeny"
+    - family-names: "Shvetsov"
+      given-names: "Egor"
+  journal: "arXiv preprint arXiv:2612.47169"
+  year: 2026
+  doi: "10.48550/arXiv.2612.47169"
+  url: "https://arxiv.org/abs/2612.47169"
