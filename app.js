@@ -59,7 +59,7 @@
       </div>
       <div class="table-scroll compact-table"><table><thead><tr><th>Task</th><th>Constructed target</th><th>Scope / horizon</th><th>Balance / metric</th></tr></thead><tbody>
         ${dataset.targets.map((target) => `<tr>${target.map((value, index) => index === 0 ? `<th scope="row">${escapeHtml(value)}</th>` : `<td>${escapeHtml(value)}</td>`).join("")}</tr>`).join("")}
-      </tbody></table></div><p class="dialog-source">Dataset structure and targets: Tables 7–9 and 11 of the preprint.</p>`;
+      </tbody></table></div><p class="dialog-source">Dataset structure and targets: Tables 1, S1–S4 and S6 of the preprint.</p>`;
     const dialog = $("#dataset-dialog");
     $("[data-close-dialog]", dialog).addEventListener("click", () => dialog.close());
     dialog.showModal();
