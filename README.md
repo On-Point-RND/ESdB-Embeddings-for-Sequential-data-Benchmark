@@ -1,5 +1,9 @@
 # ESdB: Embeddings for Sequential Data Benchmark
 
+[![Project Page](https://img.shields.io/badge/Project%20Page-2563EB?style=flat-square&logo=homepage&logoColor=white)](https://on-point-rnd.github.io/ESdB-Embeddings-for-Sequential-data-Benchmark/)
+[![arXiv: 2612.47169](https://img.shields.io/badge/arXiv-2612.47169-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47169)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/datasets/On-Point-Rnd/ESdB-Embeddings-for-Sequential-data-Benchmark)
+
 ESdB accompanies the paper **[Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](https://arxiv.org/abs/2612.47169)**.
 
 ESdB is a benchmark for evaluating self-supervised sequence embeddings across multiple downstream tasks and data domains. It brings 12 source datasets into a common event-sequence representation and provides targets for classification, regression, forecasting, and anomaly detection.
